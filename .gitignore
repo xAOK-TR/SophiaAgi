@@ -1,0 +1,14 @@
+## Visual Studio / .NET Windows Forms .gitignore
+.vs/
+bin/
+obj/
+*.user
+*.suo
+*.cache
+*.log
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+.DS_Store
+Thumbs.db
